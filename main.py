@@ -115,7 +115,7 @@ from aiogram.types import (BotCommand, InputMediaPhoto, InputMediaVideo,
 
 import os
 TOKEN = os.getenv("BOT_TOKEN","").strip()
-APP_URL = os.getenv("WEBAPP_URL","").strip().rstrip("/")
+APP_URL = os.getenv("WEBAPP_URL","").strip().rstrip("/") or "https://bot-1797529706-4739-1wanttokisxd.bothost.tech"
 if not TOKEN:
     raise SystemExit("Укажите BOT_TOKEN в настройках хостинга.")
 if APP_URL and not APP_URL.startswith("https://"):
